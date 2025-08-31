@@ -1,38 +1,399 @@
-.App {
-  text-align: center;
+*{
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Navbar */
+.navcontainer{
+  display: flex;
+  justify-content: space-around;
+  background: whitesmoke;
+  color: gray;
+  height: 75px;
+  align-items: center;
+}
+.navItems{
+  display: flex;
+  width: 1200px;
+  justify-content: space-around;
+  height: 50px;
+  align-items: center;
+}
+.navItems li{
+  list-style-type: none;
+  font-size: 25px;
+  padding-left: 1rem;
+  cursor: pointer;
+  margin-left: 50px;
+}
+.iconName{
+  display: flex;
+  height: 60px;
+  font-size: 45px;
+  cursor: pointer;
+  font-weight: 800;
+  margin-bottom: 7px;
+  align-items: center;
+}
+.iconName p>img{
+  height: 40px;
+  width: 40px;
+  border-radius: 30px;
+  margin-right: 5px;
+  margin-top: 19px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Home */
+.homeContainer{
+  height: 870px;
+  /* margin: 0 150px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  background: url('https://www.pixelstalk.net/wp-content/uploads/2016/08/Travel-Images-For-Desktop.jpg');
+  background-size:cover;
+  background-repeat: no-repeat;
+}
+.homeValue1 h3{
+  font-size: 4rem;
+  margin: 0 150px;
+  color: white;
+}
+.homeValue1 h1{
+  font-size: 7rem;
+  margin: 0 150px;
+  color: whitesmoke;
+}
+.homeValue1 p{
+  font-size: 2rem;
+  margin: 0 150px;
+  color: whitesmoke;
+}
+.homeValue1{
+  margin-top: 80px;
+}
+/* .homeValue2{
+  margin-bottom: 200px;
+} */
+.homeInput{
+  display: flex;
+  justify-content: space-between;
+  /* margin-bottom: 250px; */
+  margin: 0 150px 250px 150px;
+}
+.homeInput1{
+  display: flex;
+  justify-content: space-between;
+  /* width: 400px; */
+}
+.homeValue2 input{
+  width: 300px;
+  height: 2rem;
+  font-size: 1.2rem;
+  margin-right: 45px;
+  padding: 0 5px;
+}
+.homeValue2 p{
+  border: 1px solid gray;
+  height: 34px;
+  width: 30px;
+  font-size: 1.5rem;
+  padding-left: 5px;
+  /* margin-left: 30px ; */
+  background-color: black;
+  color: white;
+}
+.homeInput button{
+  height: 2.3rem;
+  width: 150px;
+  margin-right: 170px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 0 1.6rem;
+  cursor: pointer;
+  background-color: #1E2A5E;
+  color: whitesmoke;
+}
+.homeValue2{
+  display: flex;
+  align-items: center;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Top Spots */
+
+.TopSpotsContainer1{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+.TopSpotsContainer1 h1{
+  font-family:   Arial, sans-serif;
+  font-weight: bold;
+  margin: 10px 0;
+}
+.TopSpotsContainer1 h4{
+  font-size: 20px;
+  padding-bottom: 40px;
+}
+
+.TopSpotsContainer2 img{
+  height: 600px;
+  margin-left: 45px;
+  border-radius: 30px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+/* Offer */
+.offerContainer{
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  background: #19286c;
+  height: 400px;
+  margin-top: 70px;
+}
+.offerContainer h2{
+  margin-top: 100px;
+  font-size: 50px;
+}
+.offerContainer h3{
+  margin-top: 10px;
+  font-size: 50px;
+}
+.offerContainer button{
+  margin-top: 30px;
+  height: 40px;
+  width: 110px;
+  font-size: larger;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+/* Deals  */
+
+.DealsContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.DealsContainer h1{
+  margin-top: 90px;
+  font-size: xx-large;
+}
+.DealsContainer h4{
+  margin-top: 10px;
+  font-size: x-large;
+}
+
+.DealImageContainer1{
+  display: flex;
+  margin: 70px 90px;
+  /* border-radius: 10px; */
+  /* background: #cc8c8c; */
+}
+.DealImageContainer2 img{
+  height: 350px;
+  width: 100%;
+}
+.DealImageContainer2{
+  /* border: 2px solid; */
+  /* border-radius: 30px; */
+  margin: 0 20px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.DealImageContainer2 h3{
+  font-size: x-large;
+  padding: 8px 9px;
+}
+.DealImageContainer2 p{
+  display: flex;
+  justify-content: space-between;
+  padding: 7px 5px;
+}
+.DealImageContainer2 p>button{
+  height: 2rem;
+  width: 6rem;
+  margin: 10px 10px;
+  background: #1E2A5E;
   color: white;
 }
-
-.App-link {
-  color: #61dafb;
+.DealImageContainer2 p>span{
+  font-size: x-large;
+  margin: 5px 18px;
+}
+.DealP{
+  margin-left: 7px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* NewsLetter */
+
+.newsContainer{
+  display: flex;
+  background: #19286c;
+  height: 400px;
+  margin-top: 70px;
+  align-items: center;
+  justify-content: space-around;
+}
+.newsCon1{
+  font-size: 35px;
+  color: rgb(162, 171, 171);
+}
+.newsCon1 h3{
+  font-style: italic;
+  font-weight: 500;
+}
+.newsCon2{
+  font-size: 30px;
+  width: 600px;
+  color: rgb(148, 152, 152);
+}
+.newsCon2 input{
+  height: 25px;
+  width: 300px;
+  font-size: 16px;
+  padding-left: 5px;
+}
+.newsCon2 button{
+  height: 29px;
+  padding:5px 9px 5px 9px ;
+  background: #263783;
+  color: rgb(190, 193, 196);
+  cursor: pointer;
+}
+
+/* Testimonila */
+
+.TCon1{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+.TCon1 h2{
+  font-size: 40px;
+  margin-top: 10px;
+  margin-left: 110px;
+}
+
+.TCon2{
+  display: flex;
+  margin: 8px 110px;
+}
+.star{
+  font-size: 25px;
+  margin-bottom: 13px;
+  margin-left: 4px;
+  margin-top: 10px;
+}
+.feedback{
+  margin: 0 8px;
+
+}
+
+.TCon3{
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  margin-right: 20px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.TInner1{
+  display: flex;
+  margin: 10px 0;
+}
+.TInner2{
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+.name{
+  margin-bottom: 3px;
+  font-weight: bold;
+}
+.TInner1 img{
+  height: 90px;
+  width: 90px;
+  margin-right: 4px;
+}
+
+/* Footer */
+
+.fCon1{
+  display: flex;
+  flex-direction: column;
+  margin:70px 0 0 0 ;
+  /* border: 2px solid yellowgreen; */
+  justify-content: center;
+  align-items: center;
+  background: #182045;
+}
+.fCon1 p{
+  color: rgb(148, 147, 147);
+}
+.fCon2{
+  display: flex;
+  margin-top: 50px;
+  margin-bottom: 30px;
+  justify-content: center;
+}
+.codeG{
+  height: 10px;
+  width: 350px;
+  margin-right: 50px;
+}
+.codeG h3{
+  font-size: 25px;
+  margin-bottom: 8px;
+  color: rgb(121, 134, 145);
+}
+.codeG button{
+  margin-top: 15px;
+  width: 100px;
+  height: 2.1rem;
+  font-size: 1rem;
+  background: #263783;
+  color: whitesmoke;
+  cursor: pointer;
+}
+.codeG{
+  color: gray;
+}
+.quickL{
+  margin-right: 50px;
+}
+.quickL h3{
+  font-size: 25px;
+  margin-bottom: 8px;
+  color: rgb(121, 134, 145);
+}
+.quickL p{
+  margin-bottom: 6px;
+  color: gray;
+}
+
+.ourS{
+  margin-right: 50px;
+}
+.ourS h3{
+  font-size: 25px;
+  margin-bottom: 8px;
+  color: rgb(121, 134, 145);
+}
+.ourS p{
+  margin-bottom: 6px;
+  color: gray;
+}
+.conu h3{
+  font-size: 25px;
+  margin-bottom: 8px;
+  color: rgb(121, 134, 145);
+}
+.conu p{
+  margin-bottom: 6px;
+  color: gray;
 }
